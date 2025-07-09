@@ -1,0 +1,277 @@
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.571), rgba(0, 0, 0, 0.521)),
+    url(../img/2682838.jpg);
+  background-size: cover;
+  background-attachment: local;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+#header-left {
+  justify-content: start;
+}
+
+#header-website-info {
+  position: relative;
+  width: max-content;
+  height: max-content;
+  gap: 20px;
+  margin-left: 50px;
+}
+
+#header-website-info img {
+  width: 50px;
+}
+
+#header-website-info span {
+  font-family: Iran;
+  color: white;
+  font-size: 19px;
+  text-shadow: 0 0 3px black;
+}
+
+#header-right {
+  justify-content: end;
+  gap: 40px;
+  flex-direction: row-reverse;
+}
+
+#header-right a:first-child {
+  margin-right: 50px;
+  text-shadow: 0 0 3px black;
+  background-color: var(--highlight);
+  border-radius: 10px;
+  padding: 5px 20px;
+}
+
+#header-right a {
+  font-family: Iran;
+  color: white;
+  text-decoration: none;
+}
+
+#landing {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+
+#landing h1 {
+  font-family: Iran;
+  font-size: 50px;
+  color: #ed2b2a;
+  text-shadow: 0 0 4px black;
+  opacity: 0;
+  animation: load 2s 1 forwards;
+}
+
+#landing p {
+  font-family: Iran;
+  font-size: 24px;
+  color: white;
+  width: 50%;
+  text-align: center;
+  font-weight: 100;
+  opacity: 0;
+  animation: load 2s 1 forwards;
+  animation-delay: 2s;
+}
+
+#landing hr {
+  color: rgba(255, 255, 255, 0.37);
+  width: 0;
+  height: 0;
+  animation: load-hr 2s 1 forwards;
+  animation-delay: 1s;
+}
+
+#anime {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#anime #anime-fix {
+  position: absolute;
+  left: var(--left);
+  top: -30px;
+  width: 30px;
+  animation: anim var(--time) infinite forwards ease;
+  animation-delay: var(--delay);
+  z-index: -1;
+}
+
+@keyframes anim {
+  from {
+    transform: rotate(0deg);
+    top: -30px;
+  }
+
+  to {
+    transform: rotate(360deg);
+    top: 100%;
+  }
+}
+
+#inside_container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: block;
+  margin-top: 200px;
+}
+
+#box-container {
+  position: relative;
+  width: 70%;
+  height: 300px;
+  left: 15%;
+  display: flex;
+  flex-direction: row;
+  margin-top: 90px;
+}
+
+#box-container > div {
+  width: 50%;
+  height: 100%;
+}
+
+#box-container >#top-side-text {
+  font-family: Iran;
+  text-align: center;
+  color: rgb(36, 36, 36);
+  font-size: 30px;
+}
+
+#box-container > #top-side-text p {
+  font-size: 17px;
+  line-height: 40px;
+  font-weight: 100;
+  color: #686666;
+}
+
+#box-container > #top-side-text button {
+  position: relative;
+  font-family: Iran;
+  color: white;
+  background-color: var(--highlight);
+  padding: 5px 30px;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+#box-container > #box-container-content img {
+  width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px black;
+}
+
+
+
+#box-container  > #top-side-text button:hover {
+  background-color: red;
+  transition: 500ms;
+  animation: button 2s forwards;
+}
+
+@keyframes button{
+  from{
+    width: 30%;
+    padding: 5px 30px;
+
+  }
+
+  to{
+    width: 50%;
+    padding: 10px 35px;
+
+  }
+}
+
+
+#info{
+  position: relative;
+  left: 10%;
+  width: 80%;
+  height: max-content;
+  margin-top: 60px;
+}
+
+#info-box{
+  position: relative;
+  width: 250px;
+  height: 400px;
+  background-color: var(--container);
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.315);
+}
+
+#info-box #box-img{
+  position: relative;
+  width: 100%;
+  height: 50%;
+}
+
+#info-box #box-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#info-box #box-title{
+  position: relative;
+  width: 100%;
+  height: 10%;
+  justify-content: end;
+  place-items: center;
+  border-bottom: solid rgba(0, 0, 0, 0.226) 1px;
+}
+
+#info-box #box-title h2{
+  font-family: Iran;
+  font-size: 17px;
+  color: rgba(32, 32, 32, 0.952);
+  margin-right: 10px;
+}
+
+#info-box #box-des{
+  position: relative;
+  width: 100%;
+  height: 40%;
+  justify-content: end;
+  place-items: start;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.212);
+}
+
+#info-box #box-des p{
+  font-family: Iran;
+  font-size: 15px;
+  color: rgba(53, 53, 53, 0.952);
+  margin-right: 10px;
+  text-align: center;
+}
+
+#small-box{
+  position: relative;
+  width: 200px;
+  min-height: 200px;
+  gap: 10px;
+}
+
+#small-box{
+  width: 80px;
+}
+
+#small-box span{
+  font-family: Iran;
+  color: rgba(26, 25, 25);
+  font-size: 17px;
+  color: #00227e;
+}
